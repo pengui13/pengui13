@@ -42,7 +42,6 @@ S&P 500 with machine learning.
 
 - [exuperi.com](https://exuperi.com): honest reviews of Budapest rentals, written by the people who lived in them
 - [cryphos](https://github.com/pengui13/cryphos-back): crypto market analytics with trading bots and Telegram alerts
-- [neetcode-submissions](https://github.com/pengui13/neetcode-submissions): my daily algorithms practice
 
 Open to backend roles, remote or in Budapest.
 <p>
